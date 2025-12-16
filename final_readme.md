@@ -1,5 +1,7 @@
 # Home Credit Default Risk — ML Library
 
+Sofia Pirogova, Dmitrii Kuptsov
+
 This library implements an end-to-end machine learning pipeline for predicting default risk on the [Home Credit dataset](https://www.kaggle.com/competitions/home-credit-default-risk).  
 It is built as a modular codebase that can be extended over time.
 
